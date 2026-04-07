@@ -1,0 +1,153 @@
+body {
+    background-color: #f0f8ff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #3b6fa3;
+    text-align: center;
+    font-size: 32px;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.input-section input {
+    flex: 2;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #922121;
+    border-radius: 8px;
+}
+
+.input-section input[type="date"] {
+    flex: 1;
+}
+
+button {
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+.filter-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.filter-section button {
+    background-color: #ecf0f1;
+    color: #2c3e50;
+    flex: 1;
+}
+
+.filter-section button.active {
+    background-color: #3498db;
+    color: white;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background-color: #f9f9f9;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+li span:not(.task-number) {
+    flex: 2;
+}
+li .task-number {
+    flex: 0 0 auto;
+}
+
+
+li .task-date {
+    flex: 1;
+    font-size: 14px;
+    color: #147880;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.overdue {
+    background-color: #ffe6e6;
+    border-left: 4px solid #e74c3c;
+}
+
+.delete-btn {
+    background-color: #e74c3c;
+}
+
+.delete-btn:hover {
+    background-color: #c0392b;
+}
+
+.toggle-btn {
+    background-color: #27ae60;
+}
+
+.toggle-btn:hover {
+    background-color: #219a52;
+}
+.stats {
+    display: flex;
+    justify-content: space-around;
+    background-color: #ecf0f1;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.stats span {
+    color: #2c3e50;
+}
+.task-number {
+    font-weight: bold;
+    color: #3498db;
+    min-width: 35px;
+    text-align: right;
+    margin-right: 8px;
+}
+
+li span:first-child.task-number {
+    /* переопределяем, если нужно */
+    flex: 0 0 auto;
+}
